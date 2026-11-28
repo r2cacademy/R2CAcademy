@@ -7,14 +7,14 @@ import roboticsMiddle from "../../assets/robotmiddle.jpg";
 import roboticsAdvance from "../../assets/robotadvance.jpg";
 import drone from "../../assets/drone.png";
 import statellite from "../../assets/satellite.jpeg";
-import analyticalThinking from "../../assets/analyticalThinking.gif";
+import analyticalThinking from "../../assets/analyticalthinking.gif";
 import certificate from "../../assets/certificate.gif";
 import confidence from "../../assets/confidence.gif";
 import creativity from "../../assets/creativity.gif";
-import kitSoftware from "../../assets/kitSoftware.gif";
-import onlineLive from "../../assets/onlineLive.gif";
+import kitSoftware from "../../assets/kitsoftware.gif";
+import onlineLive from "../../assets/onlinelive.gif";
 import personalized from "../../assets/personalized.gif";
-import workingProject from "../../assets/workingProject.gif";
+import workingProject from "../../assets/workingproject.gif";
 import stemCourse from "../../assets/stemcourse.jpeg";
 import stem from "../../assets/stem.jpeg";
 

@@ -4,7 +4,7 @@ import Agriculture from "../../assets/Industry/Agriculture.svg";
 import CommunicationService from "../../assets/Industry/CommunicationService.svg";
 import Education from "../../assets/Industry/Education.svg";
 import RemoteMonitoring from "../../assets/Industry/RemoteMonitoring.svg";
-import solar from "../../assets/Industry/solar.svg";
+import solar from "../../assets/Industry/Solar.svg";
 
 const Industry = () => {
     return (

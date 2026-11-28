@@ -1,7 +1,7 @@
 import React from 'react';
 import "../../App.css";
 import DigitalMarketing from "../../assets/Service/DigitalMarketing.svg";
-import electronicSale from "../../assets/Service/saleSupport.svg";
+import electronicSale from "../../assets/Service/SaleSupport.svg";
 import labsetup from "../../assets/Service/RoboticLab.svg";
 import outSourcing from "../../assets/Service/OutSourcing.svg";
 
