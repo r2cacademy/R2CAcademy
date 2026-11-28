@@ -1,4 +1,4 @@
-import heroSection from "../../assets/heroSection.jpg";
+import heroSection from "../../assets/herosection.jpg";
 import about from "../../assets/About1.jpg";
 import about1 from "../../assets/About2.jpg";
 import about2 from "../../assets/About3.jpg";
